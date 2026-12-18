@@ -2,9 +2,9 @@
 cask "agentgate" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.0.12"
-  sha256 arm:   "a99354b3a04610b3f51f5c3c04f194418e34152ef7ab16d0e526ef8f2fa0cd3a",
-         intel: "39bce577201be40f152739f004b73c12ec38cf5c251f822b3c9ff61006a238bd"
+  version "2.0.13"
+  sha256 arm:   "d0d54ab2e89b0477422de81ab1103d2bd1e92e70d18d3a2f3d3398f4187e78f9",
+         intel: "819e2b29920a8588f2b0f34e59074c50aecbd62fe9d424e978094693cda7553a"
 
   url "https://github.com/dengmengmian/muxlayer/releases/download/v#{version}/MuxLayer_#{version}_#{arch}.dmg",
       verified: "github.com/dengmengmian/muxlayer/"
