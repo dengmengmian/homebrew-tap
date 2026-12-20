@@ -1,9 +1,9 @@
 cask "muxlayer" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.0.13"
-  sha256 arm:   "d0d54ab2e89b0477422de81ab1103d2bd1e92e70d18d3a2f3d3398f4187e78f9",
-         intel: "819e2b29920a8588f2b0f34e59074c50aecbd62fe9d424e978094693cda7553a"
+  version "2.0.14"
+  sha256 arm:   "e9576f3137bc80065ddf4b2702b11133f7f6b1a2113f6d1e27384230d8ecb1cd",
+         intel: "c3cc5bdc7e0e6c93a6009897792c11a76b3984c4a26b9ec1b76421ffb3b90fab"
 
   url "https://github.com/dengmengmian/muxlayer/releases/download/v#{version}/MuxLayer_#{version}_#{arch}.dmg",
       verified: "github.com/dengmengmian/muxlayer/"
